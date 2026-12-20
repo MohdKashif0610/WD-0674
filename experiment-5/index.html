@@ -8,23 +8,57 @@
 <body>
     <h1 align="center">Student Registration Form </h1>
     <hr>
+    <form action="#" method="post">
+        <div style="border: 2px solid black; padding: 20px; width: 550px; margin: 0 auto;">
+        <! --name-- >
+        <label for="name">Full Name (Required):</label>
+        <input placeholder="Enter Name" name="name" id="Name" type="text" required>
+        <br></br>
 
-    <! --name-- >
-    <label for="name">Full Name:</label>
-    <input placeholder="Enter Name" name="name" id="Name" type="text">
+        <! --Email-- >
+        <label for="email">Email (Required):</label>
+        <input placeholder="abc@example.com" id="email" type="email" name="email" required>
+        <br></br>
 
-    <! --Email-- >
-    <label for="email">Email:</label>
-    <input placeholder="abc@gmail.com" id="email" type="email" name="email">
+        <! --password-- >
+        <label for="password">Password (Required):</label>
+        <input id="password" type="password" name="name" placeholder="123@#4&&" required>
+        <br></br>
 
-    <! --password-- >
-    <label for="password">Password:</label>
-    <input id="password" type="password" name="name" placeholder="123@#4&&">
+        <! --gender-- >
+        <label for="gender">Gender:</label>
+        <input id="gender" type="radio" name="gender" >Male</>
+        <input id="gender" type="radio" name="gender" >Female</>
+        <input id="gender" type="radio" name="gender" >Other</>
+        <br></br>
 
-    <! --gender-- >
-    <label for="gender">Gender:</label>
-    <input id="gender" type="radio" >
+        <! --Course-- >
+        <label for="course">course:</label>
+        <select id="course" name="cousre" value="--select course--" required>
+            <option value="--select course--">--select course--</option>
+            <option value="BTech">B Tech</option>
+            <option value="BCA">MBA</option>
+            <option value="MBBS">MBBS</option>
+            <option value="Law">Law</option>
+        </select>
+        <br></br> 
+        <! --contact-- >
+        <label for="phone">Contact No:</label>
+        <input id="phone" type="tel" placeholder="0123456789" name="phone" maxlength="10">
+        <br></br>   
+        <label for="address">Address:</label>
+        <br>
+        <textarea id="address" name="address" rows="8" cols="40" placeholder="Enter your Adrress"></textarea>
+        <br></br>
 
-        
+        <button type="register">Register</button>
+        <button type="clear">Clear</button>
+        <br>
+        <hr>
+        <p align="center">&copy 2027 Student registeration Portal</p>
+
+    
+        </div>
+    </form>    
 </body>
 </html>
