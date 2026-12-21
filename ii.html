@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Website Navigation</title>
+    <style>
+        /* Main outer container matching the output border */
+        .container {
+            border: 1px solid #333;
+            padding: 10px;
+            width: 95%;
+            margin: 10px auto;
+            font-family: "Times New Roman", Times, serif;
+        }
+
+        /* Objective 5: block for full-width sections like header */
+        header {
+            display: block;
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        /* Objective 5: inline-block for horizontal menu items */
+        .inline-block-menu {
+            margin-bottom: 10px;
+        }
+
+        .inline-block-menu a {
+            display: inline-block;
+            background-color: #9cb6c9; /* Light blue-grey */
+            color: #000;
+            text-decoration: none;
+            padding: 5px 10px;
+            margin-right: 5px;
+            border: 1px solid #7a94a8;
+        }
+
+        /* Objective 6: float property for arranging navigation links side by side */
+        .float-menu a {
+            float: left;
+            background-color: #77dd77; /* Light green */
+            color: #000;
+            text-decoration: none;
+            padding: 5px 10px;
+            margin-right: 5px;
+            border: 1px solid #5cb85c;
+        }
+
+        /* Objective 7: clear property to prevent content overlap after floated elements */
+        .clear-fix {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header section -->
+        <header>
+            My Website Navigation
+        </header>
+
+        <!-- First Row: Inline-Block Navigation -->
+        <nav class="inline-block-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Second Row: Floated Navigation -->
+        <nav class="float-menu">
+            <a href="#dashboard">Dashboard</a>
+            <a href="#profile">Profile</a>
+            <a href="#messages">Messages</a>
+            <a href="#logout">Logout</a>
+        </nav>
+
+        <!-- Clearing floats so the container wraps properly without overlap -->
+        <div class="clear-fix"></div>
+    </div>
+
+</body>
+</html>

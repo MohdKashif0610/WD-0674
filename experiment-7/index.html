@@ -5,45 +5,77 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Experiment-7</title>
     <style>
-       body{
-        margin: 20px 2%;
-        border: 2px solid black;
-        padding: 4px 8px 42px;
-        min-height: 160px;
-        font-family: "Times New Roman", serif;
-       }
+        .high {
+            color: red;
+        }
        header{
         display: block;
         background: lightgray;
-        padding: 16px 10px;
+        padding: 10px;
         text-align: center;
-        margin-bottom: 15px;
+        margin-bottom: 10px;
        }
-       header span{
-        disolav: inline;
-        
+       .inline-block-menu {
+            margin-bottom: 10px;
+        }
+        .inline-block-menu a {
+            display: inline-block;
+            background-color: #9cb6c9; /* Light blue-grey */
+            color: #000;
+            text-decoration: none;
+            padding: 5px 10px;
+            margin-right: 5px;
+            border: 1px solid #7a94a8;
+        }
+        /* Objective 6: float property for arranging navigation links side by side */
+        .float-menu a {
+            float: left;
+            background-color: #77dd77; /* Light green */
+            color: #000;
+            text-decoration: none;
+            padding: 5px 10px;
+            margin-right: 5px;
+            border: 1px solid #5cb85c;
+        }
+
+       .box{
+        color: rgb(0, 183, 255);
+        }
+       .container{
+         border: 1px solid #333;
+            padding: 15px 15px 40px 15px;
+            width: 90%;
+            margin: 20px auto;
+            font-family: "Times New Roman", Times, serif;
        }
     </style>    
 </head>
 <body>
+    <div class="container">
     <header>
         My <span class="high">Website</span> Navigation
     </header>
 
     <! --inline-block example-- >
     <nav class="inline-block-menu" aria-label="main navigation">
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">services</a></li>
-            <li><a href="#">content</a></li>
-            <li><a href="#">Dashboard</a></li>
-            <li><a href="#">Profile</a></li>
-            <li><a href="#">Message</a></li>
-            <li><a href="#">Logout</a></li>
-        </ul>
+            <nav class="inline-block-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+    
     </nav>    
-    <!-- float + claer-->
+     <!-- Second Row: Floated Navigation -->
+        <nav class="float-menu">
+            <a href="#dashboard">Dashboard</a>
+            <a href="#profile">Profile</a>
+            <a href="#messages">Messages</a>
+            <a href="#logout">Logout</a>
+        </nav>
+     <!-- Clearing floats so the container wraps properly without overlap -->
+     <div class="clear-fix"></div> 
+    </div>    
+
 
 
 </body>
