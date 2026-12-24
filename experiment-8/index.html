@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>experiment-8</title>
+        <style>
+            *{
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            body{
+                font-family: Arial, sans-serif;
+                background-color: white;
+                padding: 30px;
+            }
+
+            /* Flex container holding the three profile cards */
+        .container {
+            display: flex;              /* Enables Flexbox */
+            flex-direction: row;        /* Places cards left to right */
+            justify-content: center;    /* Centers cards horizontally (main axis) */
+            align-items: center;        /* Centers cards vertically (cross axis) */
+            flex-wrap: wrap;            /* Moves cards to next line on smaller screens */
+            gap: 20px;                  /* Space between cards */
+            border: 1.5px solid #000;   /* Outer frame matching the lab output */
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+       /* Individual student card */ 
+        .card {
+            display: flex;
+            flex-direction: column;    /* Stacks avatar and text top to bottom */
+            align-items: center;       /* Centers card content horizontally */
+            background-color: #ffffff;
+            width: 220px;
+            padding: 20px 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+            text-align: center;
+        }
+
+        /* Circular initials avatar */
+        .avatar {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background-color: #007bff;
+            color: #ffffff;
+            font-size: 20px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;    /* Horizontally centers initials */
+            align-items: center;        /* Vertically centers initials */
+            margin-bottom: 12px;
+        }
+        .card h3 {
+            font-size: 15px;
+            color: #000000;
+            margin-bottom: 6px;
+        }
+
+        .card p {
+            font-size: 12px;
+            color: #555555;
+            line-height: 1.5;
+        }
+
+        </style>    
+    </head>
+    <body>
+        <div class="container">
+            <div class="card">
+                <div class="avatar">JK</div>
+                <h3>Jeet Kumar </h3>
+                <p>B.Tech - CSE </p>
+                <p>Roll No: 21CS1007 </p>
+                <p>1st Year </p>
+            </div>
+            
+            <div class="card">
+                <div class="avatar">AR</div>
+                <h3>Asha Rani</h3>
+                <p>B.Tech - IT</p>
+                <p>Roll No: 21IT1012</p>
+                <p>1st Year</p>
+            </div>
+            
+            <div class="card">
+                <div class="avatar">RK</div>
+                <h3>Rohit Kumar</h3>
+                <p>B.Tech - ECE</p>
+                <p>Roll No: 21EC1009</p>
+                <p>1st Year</p>
+            </div>  
+        </div>  
+    </body>        
+            
+</html>        
