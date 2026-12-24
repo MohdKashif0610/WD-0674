@@ -4,35 +4,137 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title> experiment-9</title>
+        <style>
+            *{
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            body{
+                font-family: Arial, sans-serif;
+                background-color: white;
+                padding: 20px;
+                color: #222;
+            }    
+
+            h1 {
+                   text-align: center;
+                  font-size: 24px;
+                  margin-bottom: 20px;
+                }
+
+            .container{
+                display: flex;
+                grid-template-columns: repeat(4, 1fr);
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 20px;
+                border: 1.5px solid black;
+                padding: 20px;
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+             .card {
+            display: flex; 
+            flex-direction: column;     /* Stacks avatar and text top to bottom */
+            align-items: center;       /* Centers card content horizontally */
+            background-color: #ffffff;
+            width: 220px;
+            padding: 20px 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+            text-align: center;
+        }
+
+        /* Desktop (large screens: >=1024px) - 4 columns */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .card p.description {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .card p.price {
+      font-size: 14px;
+      font-weight: bold;
+      color: #000;
+    }
+
+        /* Tablet (medium screens: 601px - 1023px) - 2 columns */
+    @media (max-width: 1023px) {
+      .container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile (small screens: <=600px) - 1 column */
+    @media (max-width: 600px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+        </style>    
     </head>
     <body>
+        <h1 align="center">Responsive Product Grid</h1>
         <div class="container">
-                <h1 align="center">Responsive Product Grid</h1>
             <div class="card">    
                 <img src="image.jgp" alt="Product 1">
                 <h3 class="product 1">Product 1</h3>
-                <p>High-quality item with great features</p>
+                <p class="description">High-quality item with great features</p>
                 <p class="price">&#8377; 499</p>
             </div>    
             <div class="card">
                 <img src="image.jpg" alt="Product 2">
-                <h3>Product 2</h3>
-                <p>Durable and stylish for daily use.</p>
-                <p>&#8377; 799</p>
+                <h3 class="Product 2">Product 2</h3>
+                <p class="description">Durable and stylish for daily use.</p>
+                <p class="price">&#8377; 799</p>
             </div>
-            <div>
+            <div class="card">
                 <img src="image.jpg" alt="Product 3">
-                <h3>Product 3</h3>
-                <p>Lightweight and comfortable</p>
-                <p>&#8377; 1299</p>
+                <h3 class="Product 3">Product 3</h3>
+                <p class="description">Lightweight and comfortable</p>
+                <p class="price">&#8377; 1299</p>
             </div>
             <div class="card">
                 <img src="image.jpg" alt="Product 4">
-                <h3>Product 4</h3>
-                <p>Trendy design with premium quality</p>     
-                <p>&#8399; 999</p>
+                <h3 class="Product 4">Product 4</h3>
+                <p class="description">Trendy design with premium quality</p>     
+                <p class="price">&#8377; 999</p>
             </div>
-            
+
         </div>             
     </body>
 </html>            
