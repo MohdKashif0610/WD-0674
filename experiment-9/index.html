@@ -5,52 +5,26 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title> experiment-9</title>
         <style>
-            *{
-                box-sizing: border-box;
-                margin: 0;
-                padding: 0;
-            }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-            body{
-                font-family: Arial, sans-serif;
-                background-color: white;
-                padding: 20px;
-                color: #222;
-            }    
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #222;
+      padding: 20px;
+    }
 
-            h1 {
-                   text-align: center;
-                  font-size: 24px;
-                  margin-bottom: 20px;
-                }
+    h1 {
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
 
-            .container{
-                display: flex;
-                grid-template-columns: repeat(4, 1fr);
-                flex-direction: row;
-                justify-content: center;
-                align-items: center;
-                flex-wrap: wrap;
-                gap: 20px;
-                border: 1.5px solid black;
-                padding: 20px;
-                max-width: 1200px;
-                margin: 0 auto;
-            }
-
-             .card {
-            display: flex; 
-            flex-direction: column;     /* Stacks avatar and text top to bottom */
-            align-items: center;       /* Centers card content horizontally */
-            background-color: #ffffff;
-            width: 220px;
-            padding: 20px 15px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
-            text-align: center;
-        }
-
-        /* Desktop (large screens: >=1024px) - 4 columns */
+    /* Desktop (large screens: >=1024px) - 4 columns */
     .container {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -91,7 +65,7 @@
       color: #000;
     }
 
-        /* Tablet (medium screens: 601px - 1023px) - 2 columns */
+    /* Tablet (medium screens: 601px - 1023px) - 2 columns */
     @media (max-width: 1023px) {
       .container {
         grid-template-columns: repeat(2, 1fr);
@@ -104,10 +78,10 @@
         grid-template-columns: 1fr;
       }
     }
-
-        </style>    
+  </style>
     </head>
     <body>
+        <div class="Products">
         <h1 align="center">Responsive Product Grid</h1>
         <div class="container">
             <div class="card">    
@@ -134,7 +108,7 @@
                 <p class="description">Trendy design with premium quality</p>     
                 <p class="price">&#8377; 999</p>
             </div>
-
+        </div>
         </div>             
     </body>
 </html>            
