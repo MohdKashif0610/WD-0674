@@ -13,12 +13,70 @@
             background-color: white;
             color: black;
         }
-        .logo{
+        .navbar{
+            display: flex; /* cone in row items*/
+            justify-content: space-between; /* for huge space right between left in one line  */
+            align-items: center; /* items in come in center in one line */
             background-color: black;
             color: white;
-            font-family: 'Times New Roman', Times, serif;
-            flex-direction: row layout;
+            padding: 15px 20px;
+            flex-wrap: wrap;
+            flex-direction: row;
+        }
+        .logo{
+            font-size: 30px;
+            font-weight: bold;
         } 
+        .nav-links{
+            list-style: none;
+            display: flex;
+            flex-direction: row;
+            gap: 25px;
+        }
+        .nav-links a,
+        .actions a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .nav-links a:hover,
+        .actions a:hover {
+            color: #cccccc;
+            text-decoration: underline;
+        }
+        .actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        main h1 {
+            font-size: 24px;
+            margin-bottom: 4px;
+        }
+        main p {
+            font-size: 14px;
+        }
+        /* Tablet Breakpoint*/
+        @media (max-width: 1024px) {
+            .nav-links {
+                gap: 15px;
+
+            }
+        }
+
+        /* Mobile Breakpoint*/
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+            }
+            .nav-links{
+                flex-direction: column;
+                gap: 8px;
+                width: 100%;
+            }
+        }
     </style>    
 </head>
 <body>
